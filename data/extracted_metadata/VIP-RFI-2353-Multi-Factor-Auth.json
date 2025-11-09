@@ -1,0 +1,28 @@
+{
+    "filename": "VIP-RFI-2353-Multi-Factor-Auth.pdf",
+    "analysis": {
+        "FileName": "VIP-RFI-2353-Multi-Factor-Auth.pdf",
+        "Summary": "Parsing succeeded. Analysis pipeline not executed in lightweight dev mode.",
+        "StructuredContentPreview": {
+            "FLORIDA DEPARTMENT": "OF LAW ENFORCEMENT\n<!-- image -->\nRequest of Information FDLE-RFI-2353\nMulti-Factor Authentication Solution\n5/23/2023",
+            "I. INTRODUCTION": "The Florida Department of Law Enforcement (FDLE) is requesting pre-procurement information on a Multi-Factor Authentication (MFA) Solution for file sharing via this Request for Information (RFI).",
+            "II. PURPOSE OF AN RFI": "Pursuant to Rule 60A-1.042, Florida Administrative Code (F.A.C.), an agency may request information by issuing a written Request for Information. Agencies may use an RFI in circumstances including, bu...",
+            "III. OVERVIEW": "There is an expressed need to implement a Multi-Factor Authentication Solution at FDLE.\nThe Department would like to explore the following:\n- · Service options that promote the delivery of high-qualit...",
+            "IV. SCOPE OF WORK": "Our primary objective is to improve the way FDLE handles Multi-Factor Authentication.\nThe solution will:\n- · Provide a modern, configurable, and user-friendly interface.\n- · Provide reliable functiona...",
+            "A. SOLUTION CAPABILITIES": "The RFI response should include a product that will meet the following requirements.",
+            "SOLUTION CAPABILITIES": "The solution shall Support Windows, Mac, and Linux operating systems.\nThe solution shall Enforce user MFA.\nThe solution shall Enforce privileged account MFA.\nThe solution shall be device agnostic to s...",
+            "B. SECURITY REQUIREMENTS": "The Florida Department of Law Enforcement's information technology resources, data, and information are valuable assets. The confidentiality, integrity, and availability of those resources must be pro...",
+            "☒ Federal Law and Policy": "☒ FBI CJIS Security Policy - Security Controls to protect criminal justice information.",
+            "☒ State Law and Rules": "Section 282.318, FS - Security of data and information technology Section 501.171, FS - Security of confidential personal information\n☒ Chapter 119, FS - Public Records\n☒\n☒ Rule 60GG-4, FAC - Cloud Co...",
+            "V. RESPONSE INSTRUCTIONS AND FORMAT": "Please submit one electronic copy, via email, to the Procurement Officer noted in Section XI below no later than the time and date noted in Section VII., Timeline. Responses must reference the RFI No....",
+            "TAB 1 - Introduction": "Please provide an introduction via cover letter, including primary point of contact information (i.e. name, title, business address, telephone and fax numbers, and business e-mail address) and a clear...",
+            "TAB 2 - Requested Information and Responses (Please reprint each request with your response )": "The FDLE's intent is to identify potential vendors that can fulfill the solution capabilities and security requirements provided in Section IV. Vendors should address all solution capabilities and sec...",
+            "VI. DISCLAIMER": "The FDLE will review all vendor RFI responses for informational purposes only. A vendor's RFI response is not an invitation to negotiate or offer to contract, and the FDLE will not use a vendor's RFI ...",
+            "VII. TIMELINE": "The dates and times listed below indicate when certain actions are required on the part of the FDLE or vendor, respectively. However, the FDLE reserves the right to modify or cancel any dates or times...",
+            "VIII. CONTACT WITH THE STATE": "Please direct any questions or issues regarding this RFI to the Procurement Officer identified herein.\nThe FDLE will post any amendments to the RFI on the Vendor Information Portal (VIP) at MyFloridaM...",
+            "IX. VENDOR COSTS AND EXPENSES": "Vendors are responsible for all costs associated with the preparation, submission, and any potential meeting to discuss this RFI. The State of Florida, particularly the Department of Law Enforcement, ...",
+            "X. FLORIDA PUBLIC RECORDS AND CONFIDENTIAL, PROPRIETARY, OR TRADE SECRET INFORMATION": "The FDLE strictly adheres to its legal obligations under Chapter 119, Florida Statutes, and Article I, Section 24 of the Florida Constitution. If a vendor considers any part of its MMR response to be ...",
+            "XI. PROCUREMENT OFFICER": "Angela Githens\nOffice of General Services/ Business Unit\n2331 Phillips Road\nTallahassee, Florida 32308\nTelephone No.: (850) 410-7300\nFax No.: (850) 410-7333\nE-mail: FDLEOGSCONTRACTS@fdle.state.fl.us\nT..."
+        }
+    }
+}
